@@ -1,0 +1,35 @@
+# Normalize text files to LF on checkout/commit
+*               text=auto eol=lf
+
+# Go & common text
+*.go            text eol=lf
+go.mod          text eol=lf
+go.sum          text eol=lf
+*.md            text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+*.json          text eol=lf
+*.toml          text eol=lf
+*.sh            text eol=lf
+Makefile        text eol=lf
+Dockerfile      text eol=lf
+
+# Windows-only scripts that truly want CRLF
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+# If you ship PowerShell scripts, pick one; LF works fine on modern PS
+# *.ps1         text eol=lf
+# or:
+# *.ps1         text eol=crlf
+
+# Binary artifacts (never touch line endings)
+*.exe           binary
+*.dll           binary
+*.so            binary
+*.dylib         binary
+*.zip           binary
+*.tar           binary
+*.gz            binary
+*.png           binary
+*.jpg           binary
+*.ico           binary

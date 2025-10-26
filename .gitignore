@@ -1,0 +1,9 @@
+# Binaries
+gcpctl
+gcpctl.exe
+*.exe
+*.out
+# Go build cache
+bin/
+dist/
+.DS_Store
