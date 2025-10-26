@@ -8,6 +8,26 @@ Cross‑platform library and CLI that communicates with the Pico 2 firmware over
 
 ## Quick start
 
+## initialization 
+# Windows
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\bootstrap-go.ps1
+# Linux
+./tools/bootstrap-go.sh
+
+## Building
+# Windows
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-go.ps1
+# Linux
+./tools/build-go.sh
+
+## Execution
+# Windows
+.\bin\gcpctl.exe --scan
+# Linux
+./bin/gcpctl --scan
+
+## OLD _ PROBABLY REMOVING
+
 ```bash
 # Ensure Go 1.21+
 cd cmd/gcpctl
